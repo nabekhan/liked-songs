@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-06T12:39:16.965542+00:00",
-  "count": 14800,
-  "added": 7,
-  "removed": 5,
-  "metadata_refreshed": false,
-  "metadata_fetched": 7,
-  "metadata_reused": 14793,
+  "checked_at": "2026-12-13T18:29:56.797552+00:00",
+  "count": 14801,
+  "added": 8,
+  "removed": 7,
+  "metadata_refreshed": true,
+  "metadata_fetched": 14801,
+  "metadata_reused": 0,
   "content_changed": true,
-  "api_requests": 202,
-  "api_compressed_responses": 155
+  "api_requests": 287,
+  "api_compressed_responses": 149
 }
