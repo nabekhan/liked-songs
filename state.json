@@ -9053,7 +9053,6 @@
     "9d10fbc5-7cf6-48ef-a361-f7a017397a1f",
     "9d1e1dd0-19de-4f31-a26c-a4ff7787446e",
     "9d1f3e52-1b17-4fc9-b01f-ad675694a879",
-    "9d210d00-af4f-46fe-a871-6e5901c59446",
     "9d27f2a2-8008-4225-90ee-d9ec4a560903",
     "9d332f3b-125d-4327-aa72-390d160cc773",
     "9d34a6df-d6fb-45f9-b433-cd55979acc2b",
@@ -12301,7 +12300,6 @@
     "d583f8f4-34bc-4f68-a72e-0a766382b96a",
     "d587abca-3a9a-437c-8eed-769f8627a0ee",
     "d5928e97-cc67-4d46-99d8-639a3ae81f18",
-    "d59405e0-f816-4d22-90bb-2a6aa41bdba6",
     "d59e1a98-1907-4941-8d55-ddbd90ddf411",
     "d59fefe3-07b8-4b7e-92d1-85d98fec0a60",
     "d5a71bdc-ea71-421a-99d0-f38d1a4cb2d5",
@@ -14809,12 +14807,12 @@
     "fffce99e-3108-481d-93c3-7bddc0007e55"
   ],
   "source_snapshot_sha": "4a835e1b50b6ab9476df73fc826c98067acb9b53",
-  "checked_at": "2026-12-20T09:52:48.942370+00:00",
+  "checked_at": "2026-12-20T09:52:57.461131+00:00",
   "last_run": {
     "additions": 2,
     "removals": 2,
-    "applied": 0,
-    "pending": 4,
+    "applied": 4,
+    "pending": 0,
     "dry_run": false
   }
 }
