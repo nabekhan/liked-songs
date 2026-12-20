@@ -12444,6 +12444,7 @@
     "d8020421-80cf-49e0-9518-74f638acc9d3",
     "d8070f3e-c69e-4aad-a92f-ff72fc82e965",
     "d80c3396-0357-425b-bdc2-a7fc3172fede",
+    "d818baae-ee61-4a67-84ae-31af1dd39316",
     "d81a4632-2845-49e1-b3d2-6132dccd5a46",
     "d81a4bc8-cda8-48bb-87d5-05eb7d19ffd1",
     "d823ad32-96ee-4ff0-9653-b99c4d39310a",
@@ -12722,6 +12723,7 @@
     "dd33af10-69b5-4185-bb78-9568750bd265",
     "dd33af24-6dd6-44a0-ada5-48598d42cc5f",
     "dd35df88-75f1-4190-a9fb-a8bc03aa6d3e",
+    "dd3b74f3-9c64-4390-b0d9-3fe418890b11",
     "dd401750-3dd2-4569-853e-a0fa2c45a4d3",
     "dd46b187-8165-41ab-bcb6-cf1c0b82a612",
     "dd488c6a-02fd-443d-a172-d57a23d64875",
@@ -14807,12 +14809,12 @@
     "fffce99e-3108-481d-93c3-7bddc0007e55"
   ],
   "source_snapshot_sha": "4a835e1b50b6ab9476df73fc826c98067acb9b53",
-  "checked_at": "2026-12-13T18:43:09.603074+00:00",
+  "checked_at": "2026-12-20T09:52:48.942370+00:00",
   "last_run": {
-    "additions": 8,
-    "removals": 7,
-    "applied": 15,
-    "pending": 0,
+    "additions": 2,
+    "removals": 2,
+    "applied": 0,
+    "pending": 4,
     "dry_run": false
   }
 }
